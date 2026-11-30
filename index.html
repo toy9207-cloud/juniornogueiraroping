@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junior Nogueira — 3× World Champion | Pullback for Jesus</title>
+<meta name="description" content="Junior Nogueira. Three-time world champion. First Brazilian world champion in ProRodeo history. Pullback for Jesus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#050505;
+  --ink:#0d0d0d;
+  --white:#fafafa;
+  --grey:#8a8a8a;
+  --line:#232323;
+  --gold:#c9a227;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:'Inter',sans-serif;font-weight:300;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:var(--black)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.bw{filter:grayscale(1) contrast(1.06)}
+
+.anton{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+.label{font-size:.7rem;font-weight:600;letter-spacing:.42em;text-transform:uppercase;color:var(--grey)}
+.label.gold{color:var(--gold)}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.6,.2,1),transform 1s cubic-bezier(.2,.6,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- NAV ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.4rem 3rem;transition:background .4s,padding .4s;mix-blend-mode:normal}
+nav.scrolled{background:rgba(5,5,5,.96);padding:1rem 3rem;border-bottom:1px solid var(--line)}
+.nav-logo{font-family:'Anton';font-size:1.35rem;letter-spacing:.06em;display:flex;align-items:center;gap:.7rem}
+.nav-logo em{font-style:normal;color:var(--gold)}
+.nav-mark{height:38px;width:auto}
+.nav-links{display:flex;gap:2.4rem;align-items:center;font-size:.72rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase}
+.nav-links a{color:var(--grey);transition:color .25s}
+.nav-links a:hover{color:var(--white)}
+.nav-shop{border:1px solid var(--white);color:var(--white)!important;padding:.55rem 1.6rem;transition:.25s}
+.nav-shop:hover{background:var(--white);color:var(--black)!important}
+@media(max-width:960px){.nav-links a:not(.nav-shop){display:none}nav{padding:1.2rem 1.5rem}}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.hero-img{position:absolute;inset:0;z-index:-2}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.hero::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(5,5,5,.96) 6%,rgba(5,5,5,.15) 55%,rgba(5,5,5,.35) 100%)}
+.hero-content{padding:0 3rem 4.5rem;max-width:1680px;width:100%;margin:0 auto}
+.hero .label{margin-bottom:1.6rem}
+.hero h1{font-size:clamp(4.5rem,16vw,17rem);letter-spacing:.01em}
+.hero-sub{display:flex;align-items:center;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-sub .tag{font-size:clamp(1rem,1.6vw,1.35rem);font-weight:400;letter-spacing:.14em;text-transform:uppercase}
+.hero-sub .tag b{color:var(--gold);font-weight:600}
+.hero-sub .rule{flex:1;height:1px;background:var(--line);min-width:60px}
+@media(max-width:820px){.hero-content{padding:0 1.5rem 3.5rem}}
+
+/* ---------- STAT STRIP ---------- */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{max-width:1680px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:2.6rem 3rem;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat .n{font-family:'Anton';font-size:clamp(2.2rem,3.6vw,3.6rem);line-height:1}
+.stat .n sup{font-size:.45em;color:var(--gold);top:-.8em}
+.stat .d{margin-top:.5rem;font-size:.7rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--grey)}
+@media(max-width:900px){.stats-grid{grid-template-columns:repeat(2,1fr)}.stat{padding:1.8rem 1.5rem}.stat:nth-child(2){border-right:0}}
+
+/* ---------- SECTION SHELL ---------- */
+section{padding:9rem 3rem;position:relative}
+.wrap{max-width:1680px;margin:0 auto}
+.narrow{max-width:1240px;margin:0 auto}
+h2.anton{font-size:clamp(3rem,8vw,8rem)}
+h2 .gold{color:var(--gold)}
+@media(max-width:820px){section{padding:6rem 1.5rem}}
+
+/* ---------- MANIFESTO ---------- */
+.manifesto{text-align:left}
+.manifesto h2{max-width:16ch}
+.manifesto p{margin-top:3rem;font-size:clamp(1.05rem,1.5vw,1.35rem);color:var(--grey);max-width:52ch;font-weight:300}
+.manifesto p b{color:var(--white);font-weight:500}
+
+/* ---------- SHOP ---------- */
+.shop{background:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.shop-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:4rem}
+.shop-head p{color:var(--grey);max-width:36ch;font-size:1rem}
+.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.product{background:var(--ink);padding:0 0 1.6rem;transition:background .3s}
+.product:hover{background:#141414}
+.product-img{aspect-ratio:1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.product-img img{width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .5s ease}
+.product:hover .product-img img{transform:scale(1.04)}
+.product-img .ph{font-family:'Anton';font-size:2rem;text-transform:uppercase;color:#1f1f1f;text-align:center;line-height:.95;transition:color .3s}
+.product:hover .product-img .ph{color:#2e2e2e}
+.product-info{padding:0 1.6rem}
+.product-info h3{font-size:.85rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.product-info .price{color:var(--grey);margin-top:.35rem;font-size:.85rem}
+.product-info .soon{display:inline-block;margin-top:1rem;font-size:.62rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.shop-foot{margin-top:2.2rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
+@media(max-width:1000px){.shop-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.shop-grid{grid-template-columns:1fr}}
+
+/* ---------- STORY ---------- */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}
+.story-copy .label{margin-bottom:2rem}
+.story-copy h2{font-size:clamp(2.6rem,5vw,5rem);max-width:12ch}
+.story-copy p{margin-top:1.6rem;color:var(--grey);font-size:1.05rem;max-width:50ch}
+.story-copy p b{color:var(--white);font-weight:500}
+.story-sig{width:190px;height:auto;margin-top:2.4rem;opacity:.92}
+.story-photo figcaption{margin-top:1.2rem;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--grey)}
+@media(max-width:960px){.story-grid{grid-template-columns:1fr;gap:3.5rem}}
+
+/* ---------- THE RUN (ledger timeline) ---------- */
+.run{background:var(--ink);border-top:1px solid var(--line)}
+.run-head{margin-bottom:4rem}
+.run-row{display:grid;grid-template-columns:120px 1fr 1.2fr;gap:2.5rem;align-items:baseline;padding:1.7rem 0;border-bottom:1px solid var(--line);transition:padding .3s}
+.run-row:first-of-type{border-top:1px solid var(--line)}
+.run-row:hover{padding-left:1rem}
+.run-year{font-family:'Anton';font-size:1.7rem;color:var(--gold)}
+.run-title{font-size:1rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+.run-detail{font-size:.92rem;color:var(--grey)}
+@media(max-width:900px){.run-row{grid-template-columns:80px 1fr;gap:1rem}.run-detail{grid-column:2}}
+
+/* ---------- PULLBACK ---------- */
+.pullback{padding:0;position:relative;isolation:isolate;min-height:100svh;display:flex;align-items:center}
+.pb-bg{position:absolute;inset:0;z-index:-2}
+.pb-bg img{width:100%;height:100%;object-fit:cover;object-position:center}
+.pullback::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(to right,rgba(5,5,5,.9) 20%,rgba(5,5,5,.35) 70%)}
+.pb-content{padding:9rem 3rem;max-width:1680px;margin:0 auto;width:100%}
+.pb-content h2{font-size:clamp(3.4rem,9vw,9rem);max-width:8ch}
+.pb-content .verse{margin-top:3rem;max-width:44ch}
+.pb-content .verse p{font-size:clamp(1.2rem,2vw,1.7rem);font-weight:300;font-style:italic;line-height:1.5}
+.pb-content .verse cite{display:block;margin-top:1.2rem;font-style:normal;font-size:.7rem;font-weight:600;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+.pb-lockup{margin-top:3.5rem;width:min(300px,60vw);height:auto;filter:drop-shadow(0 4px 24px rgba(0,0,0,.55))}
+@media(max-width:820px){.pb-content{padding:6rem 1.5rem}}
+
+/* ---------- HARDWARE ---------- */
+.hardware .label{margin-bottom:2rem}
+.hw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.hw-item{padding:3rem 2.5rem 3.4rem 0;border-bottom:1px solid var(--line)}
+.hw-item .n{font-family:'Anton';font-size:clamp(3rem,5vw,4.6rem);line-height:1}
+.hw-item .n span{color:var(--gold)}
+.hw-item h3{margin-top:.8rem;font-size:.85rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.hw-item p{margin-top:.6rem;font-size:.88rem;color:var(--grey);max-width:32ch}
+@media(max-width:900px){.hw-grid{grid-template-columns:1fr}.hw-item{padding-right:0}}
+
+/* ---------- FAITH ---------- */
+.faith{position:relative;min-height:96svh;display:flex;align-items:center;isolation:isolate}
+.faith-bg{position:absolute;inset:0;z-index:-2}
+.faith-bg img{width:100%;height:100%;object-fit:cover}
+.faith::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(5,5,5,.62),rgba(5,5,5,.78))}
+.faith-inner{max-width:1100px;margin:0 auto;text-align:center;padding:0 3rem}
+.faith-inner .label{justify-content:center;margin-bottom:2.5rem}
+.faith-inner blockquote p{font-size:clamp(1.7rem,3.6vw,3.2rem);font-weight:300;line-height:1.35}
+.faith-inner blockquote p b{font-weight:500;color:var(--gold)}
+.faith-inner cite{display:block;margin-top:2.5rem;font-style:normal;font-size:.7rem;font-weight:600;letter-spacing:.42em;text-transform:uppercase;color:var(--grey)}
+
+/* ---------- MAREPOWER / ROSTERS ---------- */
+.roster-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:4rem}
+.roster-head p{color:var(--grey);max-width:44ch;font-size:1rem}
+.roster{border-top:1px solid var(--line)}
+.roster-row{display:grid;grid-template-columns:1.3fr 1.7fr .7fr;gap:2.5rem;align-items:baseline;padding:2.1rem 0;border-bottom:1px solid var(--line);transition:padding .3s}
+.roster-row:hover{padding-left:1rem}
+.roster-name{font-family:'Anton';font-size:clamp(1.5rem,2.6vw,2.3rem);text-transform:uppercase}
+.roster-cred{font-size:.92rem;color:var(--grey)}
+.roster-cred b{display:block;color:var(--gold);font-size:.68rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;margin-bottom:.4rem}
+.roster-right{text-align:right;font-family:'Anton';font-size:1.3rem;color:var(--white)}
+.roster-right small{display:block;font-family:'Inter';font-weight:600;font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;color:var(--grey);margin-top:.2rem}
+.roster-note{margin-top:2rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
+@media(max-width:820px){.roster-row{grid-template-columns:1fr;gap:.5rem}.roster-right{text-align:left}}
+
+/* ---------- HEEL HORSES ---------- */
+.heel{background:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.heel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:4rem}
+.heel-card{background:var(--ink);padding:3rem 2.4rem;transition:background .3s}
+.heel-card:hover{background:#141414}
+.heel-card .idx{font-size:.68rem;font-weight:600;letter-spacing:.32em;color:var(--gold)}
+.heel-card h3{font-family:'Anton';font-size:2.3rem;text-transform:uppercase;margin-top:1.2rem}
+.heel-card .reg{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--grey);margin-top:.4rem}
+.heel-card p{margin-top:1.4rem;font-size:.92rem;color:var(--grey)}
+.heel-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-top:0}
+.heel-photos figure{overflow:hidden;background:var(--ink)}
+.heel-photos img{width:100%;height:300px;object-fit:cover;transition:transform .8s ease,filter .8s ease}
+.heel-photos figure:hover img{transform:scale(1.04)}
+@media(max-width:900px){.heel-grid,.heel-photos{grid-template-columns:1fr}.heel-photos img{height:240px}}
+
+/* ---------- PARTNERS ---------- */
+.partners{text-align:center;padding:7rem 3rem}
+.partners .label{justify-content:center;margin-bottom:3rem}
+.partner-row{display:flex;flex-wrap:wrap;justify-content:center;column-gap:2.8rem;row-gap:1.3rem;max-width:1100px;margin:0 auto}
+.partner-row span{font-size:.78rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--grey);transition:color .25s;white-space:nowrap}
+.partner-row span:hover{color:var(--white)}
+
+/* ---------- FOOTER ---------- */
+footer{border-top:1px solid var(--line);padding:5rem 3rem 2.5rem}
+.foot-grid{max-width:1680px;margin:0 auto;display:flex;justify-content:space-between;gap:3rem;flex-wrap:wrap;align-items:flex-end}
+.foot-brand .anton{font-size:2.6rem}
+.foot-lockup{width:210px;height:auto;margin-bottom:1.6rem}
+.foot-sig{display:block;width:230px;height:auto}
+.foot-links{display:flex;gap:2.4rem;font-size:.7rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;flex-wrap:wrap}
+.foot-links a{color:var(--grey)}
+.foot-links a:hover{color:var(--white)}
+.foot-base{max-width:1680px;margin:3.5rem auto 0;padding-top:1.6rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--grey)}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a class="nav-logo" href="#top"><img class="nav-mark" src="assets/pbfj-mark-gold.png" alt="">JUNIOR <em>NOGUEIRA</em></a>
+  <div class="nav-links">
+    <a href="#story">Story</a>
+    <a href="#pullback">The Pullback</a>
+    <a href="#hardware">Hardware</a>
+    <a href="#marepower">Marepower</a>
+    <a href="#heel">Heel Horses</a>
+    <a class="nav-shop" href="#shop">Shop</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-img"><img class="bw" src="assets/hero-nfr-win.jpg" alt="Junior Nogueira celebrating a round win at the National Finals Rodeo"></div>
+  <div class="hero-content">
+    <p class="label gold reveal">Three-Time World Champion</p>
+    <h1 class="anton reveal">Nogueira</h1>
+    <div class="hero-sub reveal">
+      <span class="tag"><b>Pullback for Jesus.</b></span>
+      <span class="rule"></span>
+      <span class="tag" style="color:var(--grey)">Presidente Prudente → Texas</span>
+    </div>
+  </div>
+</header>
+
+<!-- STAT STRIP -->
+<div class="stats">
+  <div class="stats-grid">
+    <div class="stat reveal"><div class="n">3<sup>×</sup></div><div class="d">World Champion</div></div>
+    <div class="stat reveal"><div class="n">13<sup>×</sup></div><div class="d">NFR Qualifier</div></div>
+    <div class="stat reveal"><div class="n">3.3</div><div class="d">World Record</div></div>
+    <div class="stat reveal"><div class="n">$4M<sup>+</sup></div><div class="d">Career Earnings — Rodeo &amp; Jackpot</div></div>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<section class="manifesto">
+  <div class="narrow">
+    <p class="label reveal">The First of His Nation</p>
+    <h2 class="anton reveal" style="margin-top:2rem">Greatness works <span class="gold">for a higher name.</span></h2>
+    <p class="reveal">A kid from Presidente Prudente, Brazil, who came to America with a rope, no English, and total belief. Twelve years later he is the <b>first Brazilian world champion in ProRodeo history</b> — and the most recognizable finish in the sport belongs to him.</p>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section class="shop" id="shop">
+  <div class="wrap">
+    <div class="shop-head reveal">
+      <div>
+        <p class="label gold" style="margin-bottom:1.6rem">Official Store</p>
+        <h2 class="anton" style="font-size:clamp(2.6rem,5vw,5rem)">The Collection</h2>
+      </div>
+      <p>Built on the move. Backed by the mission. Every piece supports the road to gold buckle No. 4.</p>
+    </div>
+    <div class="shop-grid">
+      <div class="product reveal">
+        <div class="product-img"><img src="assets/product-tee.jpg" alt="Pullback for Jesus Tee — gold lockup on black, signature sleeve"></div>
+        <div class="product-info"><h3>Pullback for Jesus Tee</h3><div class="price">$36</div><span class="soon">Coming Soon</span></div>
+      </div>
+      <div class="product reveal">
+        <div class="product-img"><img src="assets/product-cap.jpg" alt="Pullback for Jesus Rope Cap — gold stitch, signature side"></div>
+        <div class="product-info"><h3>Pullback for Jesus Rope Cap</h3><div class="price">$36</div><span class="soon">Coming Soon</span></div>
+      </div>
+      <div class="product reveal">
+        <div class="product-img"><img src="assets/product-hoodie.jpg" alt="Pullback for Jesus Hoodie — gold lockup, signature sleeve"></div>
+        <div class="product-info"><h3>Pullback for Jesus Hoodie</h3><div class="price">$67</div><span class="soon">Coming Soon</span></div>
+      </div>
+      <div class="product reveal">
+        <div class="product-img"><img src="assets/product-kids-tee.jpg" alt="Kids' Pullback for Jesus Tee — signature across the back"></div>
+        <div class="product-info"><h3>Kids&rsquo; Pullback Tee</h3><div class="price">$39</div><span class="soon">Coming Soon</span></div>
+      </div>
+    </div>
+    <p class="shop-foot reveal">Powered by Fourthwall · Full store launches at shop.juniornogueiraroping.com</p>
+  </div>
+</section>
+
+<!-- STORY -->
+<section id="story">
+  <div class="narrow story-grid">
+    <figure class="story-photo reveal">
+      <img class="bw" src="assets/origin-brazil.jpg" alt="Young Junior Nogueira with his father in Brazil">
+      <figcaption>Presidente Prudente — where it started</figcaption>
+    </figure>
+    <div class="story-copy reveal">
+      <p class="label">The Story</p>
+      <h2 class="anton">Believe first.</h2>
+      <p>He started roping at four years old beside his father in São Paulo state. In 2014, seven-time world champion <b>Jake Barnes</b> pulled him out of a roping school and onto the road — and at The American, Junior threw the <b>pullback heard around the world</b>.</p>
+      <p>Rookie NFR. Resistol Rookie of the Year. Then history: the 2016 all-around gold buckle, and back-to-back world titles with <b>Kaleb Driggers</b> in 2021 and 2022. He has made more 3.3-second runs than any heeler who ever lived.</p>
+      <p>He gives the credit to one place. <b>Every catch points up.</b></p>
+      <img class="story-sig" src="assets/signature-white.png" alt="Junior Nogueira's signature">
+    </div>
+  </div>
+</section>
+
+<!-- THE RUN -->
+<section class="run">
+  <div class="narrow">
+    <div class="run-head reveal">
+      <p class="label gold" style="margin-bottom:1.6rem">The Run</p>
+      <h2 class="anton" style="font-size:clamp(2.6rem,5vw,5rem)">2014 — Now</h2>
+    </div>
+    <div class="run-row reveal"><span class="run-year">2014</span><span class="run-title">The pullback heard around the world</span><span class="run-detail">The American with Jake Barnes. First Brazilian NFR qualifier. Resistol Rookie of the Year.</span></div>
+    <div class="run-row reveal"><span class="run-year">2016</span><span class="run-title">All-Around World Champion</span><span class="run-detail">First gold buckle. First Brazilian world champion in ProRodeo history.</span></div>
+    <div class="run-row reveal"><span class="run-year">2017</span><span class="run-title">3.3 seconds</span><span class="run-detail">Ties the world record with Kaleb Driggers.</span></div>
+    <div class="run-row reveal"><span class="run-year">2020</span><span class="run-title">AQHA World Champion — Apache R Hali</span><span class="run-detail">Senior Heading gold and Reserve in Senior Heeling. Same show, same mare.</span></div>
+    <div class="run-row reveal"><span class="run-year">2021</span><span class="run-title">World Champion — Team Roping</span><span class="run-detail">Driggers &amp; Nogueira take their first team roping gold buckles.</span></div>
+    <div class="run-row reveal"><span class="run-year">2022</span><span class="run-title">Back to back</span><span class="run-detail">Repeat world champions — with a single-season earnings record.</span></div>
+    <div class="run-row reveal"><span class="run-year">2024</span><span class="run-title">BFI Champions</span><span class="run-detail">Six steers, 44.76 seconds, $162,000 at the Lazy E.</span></div>
+    <div class="run-row reveal"><span class="run-year">2025</span><span class="run-title">The $354K spring</span><span class="run-detail">Back-to-back BFI titles. A third American Rodeo win. A $75K AQHA World Show — gold on Mydiamonds R Special and Seven Biggie.</span></div>
+    <div class="run-row reveal"><span class="run-year">2026</span><span class="run-title">The hunt for No. 4</span><span class="run-detail">A thirteenth straight NFR — headed to Vegas at the top of the world standings, hunting gold buckle No. 4. At the AQHA World Show, Chica Dee Tinker is the top money-earning team roping horse.</span></div>
+  </div>
+</section>
+
+<!-- PULLBACK -->
+<section class="pullback" id="pullback">
+  <div class="pb-bg"><img class="bw" src="assets/pullback-moment.jpg" alt="Junior Nogueira's trademark pullback — laid back to his horse's hip with the clock running"></div>
+  <div class="pb-content">
+    <p class="label gold reveal" style="margin-bottom:2rem">The Trademark</p>
+    <h2 class="anton reveal">Every catch points up.</h2>
+    <div class="verse reveal">
+      <p>“I can do all things through Christ who strengthens me.”</p>
+      <cite>Philippians 4:13</cite>
+    </div>
+    <img class="pb-lockup reveal" src="assets/pbfj-lockup-gold.png" alt="Pull Back for Jesus">
+  </div>
+</section>
+
+<!-- HARDWARE -->
+<section class="hardware" id="hardware">
+  <div class="narrow">
+    <p class="label gold reveal">The Hardware</p>
+    <h2 class="anton reveal" style="font-size:clamp(2.6rem,5vw,5rem);margin-bottom:4rem">Won, not given.</h2>
+    <div class="hw-grid">
+      <div class="hw-item reveal"><div class="n">3<span>×</span></div><h3>PRCA World Champion</h3><p>2016 All-Around · 2021 &amp; 2022 Team Roping</p></div>
+      <div class="hw-item reveal"><div class="n">3<span>×</span></div><h3>The American Champion</h3><p>Most recently 2025 at Globe Life Field</p></div>
+      <div class="hw-item reveal"><div class="n">2<span>×</span></div><h3>BFI Champion</h3><p>Back-to-back, 2024 &amp; 2025 — $316K combined</p></div>
+      <div class="hw-item reveal"><div class="n">3<span>×</span></div><h3>AQHA World Champion</h3><p>2020 Senior Heading · 2025 Junior Heeling &amp; Junior Heading</p></div>
+      <div class="hw-item reveal"><div class="n">4<span>×</span></div><h3>US Open to the World</h3><p>Plus the Spicer Gripp and The Wildfire</p></div>
+      <div class="hw-item reveal"><div class="n">13<span>×</span></div><h3>NFR Qualifier</h3><p>Every season since 2014</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAITH -->
+<section class="faith">
+  <div class="faith-bg"><img src="assets/sunset-silhouette.jpg" alt="Junior Nogueira horseback at sunset"></div>
+  <div class="faith-inner reveal">
+    <p class="label gold">The Foundation</p>
+    <blockquote>
+      <p>“Whatever you do, work at it with all your heart, <b>as working for the Lord.</b>”</p>
+      <cite>Colossians 3:23</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- MAREPOWER -->
+<section id="marepower">
+  <div class="narrow">
+    <div class="roster-head reveal">
+      <div>
+        <p class="label gold" style="margin-bottom:1.6rem">The Broodmare Band</p>
+        <h2 class="anton" style="font-size:clamp(2.6rem,6vw,6rem)">Marepower</h2>
+      </div>
+      <p>Some of the best mares in the world carry his brand — world champions in their own right, and the foundation of what comes next.</p>
+    </div>
+    <div class="roster">
+      <div class="roster-row reveal">
+        <span class="roster-name">Apache R Hali</span>
+        <span class="roster-cred"><b>AQHA World Champion</b>2020 Senior Heading World Champion &amp; Reserve World Champion, Senior Heeling. Apache Blue Boy x RA Soft Smoken.</span>
+        <span class="roster-right">$500,000+<small>Documented earnings</small></span>
+      </div>
+      <div class="roster-row reveal">
+        <span class="roster-name">Mydiamonds R Special</span>
+        <span class="roster-cred"><b>AQHA World Champion</b>2025 Junior Heeling World Champion. Whizkey N Diamonds x Gunnersspecialsister.</span>
+        <span class="roster-right">$68,059<small>Lifetime earnings</small></span>
+      </div>
+      <div class="roster-row reveal">
+        <span class="roster-name">Xtra Ruby Slippers</span>
+        <span class="roster-cred"><b>ARHFA Futurity Money-Earner</b>Top-5 at the AQHA World Show in Senior Heeling. Wimpys Little Step x Ruby Chic Olena.</span>
+        <span class="roster-right">$60,162<small>Lifetime earnings</small></span>
+      </div>
+      <div class="roster-row reveal">
+        <span class="roster-name">Chica Dee Tinker</span>
+        <span class="roster-cred"><b>Top Money-Earning Team Roping Horse — 2026 AQHA World Show</b>And a money-earner everywhere from WSTR jackpots to PRCA rodeo rounds. Tinker With Guns x Whiz Chica Dee.</span>
+        <span class="roster-right">$20,782<small>Lifetime earnings</small></span>
+      </div>
+    </div>
+    <p class="roster-note reveal">Lifetime earnings via QDATA · Robin Glenn Pedigrees — full roster coming</p>
+  </div>
+</section>
+
+<!-- HEEL HORSES -->
+<section class="heel" id="heel">
+  <div class="narrow">
+    <p class="label gold reveal">The Other Half of Every Gold Buckle</p>
+    <h2 class="anton reveal" style="font-size:clamp(2.6rem,6vw,6rem);margin-top:1.6rem">Heel Horsepower</h2>
+    <div class="heel-grid">
+      <div class="heel-card reveal">
+        <span class="idx">01</span>
+        <h3>Green Card</h3>
+        <div class="reg">Peppers Homespun Kid</div>
+        <p>The veteran gelding by Pepper Joe Hancock. The name says it all — the horse that helped a kid from Brazil make America home.</p>
+      </div>
+      <div class="heel-card reveal">
+        <span class="idx">02</span>
+        <h3>Timon</h3>
+        <div class="reg">Kiehnes Frosty Pepto</div>
+        <p>The buckskin that lets Junior heel like Junior — quick-footed, big-stopping, built for the pullback.</p>
+      </div>
+      <div class="heel-card reveal">
+        <span class="idx">03</span>
+        <h3>Lucky Bucky</h3>
+        <div class="reg">Smokin Copper King</div>
+        <p>The Paint that lives up to his name — bought from nine-time NFR heeler Cesar de la Cruz and gold-buckle proven.</p>
+      </div>
+    </div>
+    <div class="heel-photos reveal">
+      <figure><img class="bw" src="assets/action-gray-2.jpg" alt="Heeling action"></figure>
+      <figure><img class="bw" src="assets/horse-dun-lope.jpg" alt="Loping in the practice pen"></figure>
+      <figure><img class="bw" src="assets/horse-hug.jpg" alt="Junior with one of his horses"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section class="partners">
+  <p class="label reveal">Partners</p>
+  <div class="partner-row reveal">
+    <span>Prohats</span>
+    <span>Classic Rope</span>
+    <span>Rock and Roll Denim</span>
+    <span>CSI Saddlepads</span>
+    <span>HW Leather Co.</span>
+    <span>Nutrena Feed</span>
+    <span>Equinety</span>
+    <span>Apache R Hali</span>
+    <span>Signature Equine Hospital</span>
+    <span>Arena Werks</span>
+    <span>Las Tunas Performance Horses</span>
+    <span>Cubeit Hay Co.</span>
+    <span>Chuck Fairbanks Chevrolet</span>
+    <span>Priefert</span>
+    <span>GeneTech USA</span>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <img class="foot-lockup" src="assets/pbfj-lockup-gold.png" alt="Pull Back for Jesus">
+      <img class="foot-sig" src="assets/signature-gold.png" alt="Junior Nogueira's signature">
+    </div>
+    <div class="foot-links">
+      <a href="#story">Story</a>
+      <a href="#hardware">Hardware</a>
+      <a href="#marepower">Marepower</a>
+      <a href="#heel">Heel Horses</a>
+      <a href="#shop">Shop</a>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>JuniorNogueiraRoping.com</span>
+    <span>© 2026 Junior Nogueira · MCS Consulting</span>
+  </div>
+</footer>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>60),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
